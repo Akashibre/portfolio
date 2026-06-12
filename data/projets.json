@@ -1,0 +1,1272 @@
+{
+  "projets": [
+    {
+      "id": "cinema",
+      "annee": "3 année",
+      "matieres": ["info"],
+      "titre": "Projet Cinéma - Analyse de critiques",
+      "icon": "fas fa-film",
+      "image": "../SAE/Dashboard_cinema.png",
+      "description": "Application Dash pour l'analyse de critiques de films et la prédiction du sentiment (positif/négatif) à partir des données Allociné.",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Contexte du projet"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Le projet est né de la volonté d'explorer l'analyse de sentiments appliquée au domaine cinématographique. Nous avons choisi Allociné comme source principale de données, car ce site regroupe un grand nombre de critiques de films rédigées par des spectateurs. L'objectif était de concevoir une application web interactive, permettant d'extraire, d'analyser et de visualiser ces critiques afin de mieux comprendre la perception des films par le public."
+          },
+          {
+            "type": "titre",
+            "texte": "Objectif"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "L'objectif principal était de développer un outil capable de prédire automatiquement le sentiment (positif ou négatif) d'une critique de film grâce à un modèle de machine learning. L'application devait également offrir la possibilité d'explorer les résultats de la prédiction pour chaque film, d'afficher des statistiques globales et de permettre une navigation intuitive entre les différentes analyses."
+          },
+          {
+            "type": "titre",
+            "texte": "Méthodologie"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "1. Récupération des données : Nous avons utilisé le web scraping pour extraire les critiques et les affiches de films depuis Allociné, en veillant à respecter l'organisation des pages et la diversité des films.\n2. Prétraitement et modélisation : Les textes des critiques ont été nettoyés, tokenisés et vectorisés pour alimenter un modèle de classification supervisée (machine learning) capable de distinguer les avis positifs des avis négatifs.\n3. Développement de l'application : L'interface a été réalisée avec Dash (framework Python), permettant d'afficher dynamiquement les films, les critiques, les résultats de la prédiction et des visualisations interactives (graphiques, statistiques, etc.)."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/Dashboard_cinema.png",
+            "alt": "Dashboard de l'application cinéma"
+          },
+          {
+            "type": "titre",
+            "texte": "Fonctionnalités principales"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "- Extraction automatisée des affiches et critiques de films sur Allociné\n- Prédiction du sentiment de chaque critique grâce à un modèle de machine learning\n- Visualisation des résultats sous forme de graphiques (répartition des sentiments, scores par film, etc.)\n- Navigation interactive entre les films, avec possibilité de filtrer et d'explorer les critiques\n- Interface utilisateur ergonomique et moderne développée avec Dash"
+          },
+          {
+            "type": "titre",
+            "texte": "Compétences développées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "- Web scraping avancé avec requests et BeautifulSoup pour collecter des données structurées\n- Traitement du langage naturel (NLP) : nettoyage, vectorisation, classification de texte\n- Développement d'applications web interactives avec Dash\n- Visualisation de données et création de dashboards dynamiques\n- Analyse de sentiment appliquée à des données réelles\n- Collaboration et gestion de projet en équipe (répartition des tâches, intégration des modules)"
+          }
+          ,
+          {
+            "type": "image",
+            "src": "../SAE/Stat_cinema.png",
+            "alt": "Statistiques de l'application cinéma"
+          }
+        ]
+      }
+    },
+    {
+      "id": "section-sportive",
+      "annee": "2 année",
+      "matieres": ["info"],
+      "titre": "Projet Section Sportive Football",
+      "icon": "fas fa-futbol",
+      "image": "images/ProjetSectionSportive_Final.jpg",
+      "description": "Organisation et analyse des candidatures pour la section sportive football des Chamois Niortais.",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Contexte du projet"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Dans le cadre d'une collaboration avec le club de football des Chamois Niortais, l'objectif était de traiter et d'organiser les données issues d'une journée de candidature à la section sportive football. Les données collectées concernaient les résultats des tests des candidats, leurs postes de prédilection et diverses informations personnelles."
+          },
+          {
+            "type": "titre",
+            "texte": "Objectif"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "L'objectif principal était de réaliser une répartition des candidats par poste, d'appliquer un barème pour classer les meilleurs profils, puis de concevoir des tableaux de bord pour faciliter la prise de décision du club."
+          },
+          {
+            "type": "titre",
+            "texte": "Méthodologie"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Le projet a été mené sous Excel avec macros (VBA). Les étapes clés : nettoyage des données, création de formules de classement, automatisation de la répartition par poste, et génération de tableaux de bord dynamiques pour visualiser les résultats et les statistiques des candidats."
+          },
+          {
+            "type": "titre",
+            "texte": "Fonctionnalités principales"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "1. Nettoyage et structuration des données brutes fournies par le club.\n2. Répartition automatique des candidats selon leur poste (gardien, défenseur, milieu, attaquant, etc.).\n3. Application d'un barème de notation pour obtenir un classement objectif des meilleurs profils.\n4. Création de tableaux de bord interactifs pour l'analyse des résultats par poste, par critère et pour la sélection finale."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/stat_chamois_niortais.png",
+            "alt": "Assistant IA personnalisé"
+          },
+          {
+            "type": "titre",
+            "texte": "Compétences développées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "- Analyse de données sous Excel\n- Automatisation avec VBA (macros)\n- Visualisation et reporting (tableaux de bord)\n- Gestion de projet et relation client (club sportif)\n- Application d'un barème et classement multi-critères\n- Communication des résultats à un public non technique"
+          },
+          {
+            "type": "titre",
+            "texte": "Téléchargement"
+          },
+          {
+            "type": "telechargement",
+            "fichier": "../SAE/ProjetSectionSportive_Final.xlsm",
+            "nom": "ProjetSectionSportive_Final.xlsm"
+          }
+        ]
+      }
+    },
+    {
+      "id": "python",
+      "annee": "1 année",
+      "matieres": ["info"],
+      "titre": "Gestion de fichier PYTHON",
+      "icon": "fas fa-code",
+      "image": "images/python-project.jpg",
+      "description": "L'objectif de ce projet est d'analyser un jeu de données au format Json et de le transformer en fichier au format CSV grâce à Python",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Contexte du projet"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Dans le cadre de la SAE \"Gestion de fichier en Python\", j'ai eu l'opportunité de travailler sur un jeu de données intéressant et pertinent pour le domaine de la santé. Le fichier \"comorbidites.json\", disponible sur Updago, contient des informations sur les comorbidités associées aux pathologies, traitements chroniques ou épisodes de soins repérés par la Caisse nationale de l'Assurance Maladie (CNAM) en France."
+          },
+          {
+            "type": "titre",
+            "texte": "Objectif"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "L'objectif de la SAE était de transformer le fichier JSON fourni pour obtenir un fichier CSV avec les colonnes suivantes et uniquement pour les lignes où ces colonnes sont complètes et sans données aberrantes : patho_niv1 (Pathologie la plus précise), libelle_comorbidite (Nom Comorbidité), annee (Année), ntop (Effectif Pathologie), ncomorb (Effectif Comorbidité), proportion_comorb (Proportion), niveau_prioritaire (Niveau Prioritaire)."
+          },
+          {
+            "type": "titre",
+            "texte": "Méthodologie"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Pour ce faire, j'ai réalisé un script Python \"transformerJsonToCsv.py\" qui permet de réaliser cette transformation. J'ai pris soin de respecter les bonnes pratiques de programmation (commentaires, indentation, découpage modulaire) et de produire un fichier CSV lisible et exploitable dans Excel."
+          },
+          
+          {
+            "type": "titre",
+            "texte": "Fonctionnalités principales"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "1. Recherche automatique du fichier : Le script implémente une fonction find_comorbidites_file() qui recherche automatiquement le fichier \"comorbidites.json\" dans plusieurs emplacements courants (Bureau, Téléchargements). Cette approche évite à l'utilisateur de spécifier manuellement le chemin du fichier."
+          },
+          {
+            "type": "paragraphe",
+            "texte": "2. Chargement et validation des données : Une fois le fichier trouvé, le script charge les données JSON à l'aide de la fonction json.load() avec l'encodage UTF-8. Il vérifie ensuite que la liste de données contient bien des dictionnaires avec un champ \"fields\" avant de poursuivre le traitement."
+          },
+          {
+            "type": "paragraphe",
+            "texte": "3. Sélection des colonnes : Le code définit explicitement les colonnes à extraire dans la variable selected_columns, permettant ainsi de ne garder que les données pertinentes : patho_niv1, libelle_comorbidite, annee, ntop, ncomorb, proportion_comorb, et niveau_prioritaire."
+          },
+          {
+            "type": "paragraphe",
+            "texte": "4. Tri multi-critères : Les données sont triées par plusieurs colonnes à l'aide de la fonction sorted() avec une fonction lambda comme clé. Le tri s'effectue par proportion de comorbidité (décroissant), puis par pathologie, comorbidité et année."
+          },
+          {
+            "type": "paragraphe",
+            "texte": "5. Traitement du niveau prioritaire : Pour chaque entrée, la colonne \"niveau_prioritaire\" qui contient une liste de valeurs est transformée en une seule valeur correspondant au maximum de la liste. Cela simplifie l'exploitation des données."
+          },
+          {
+            "type": "paragraphe",
+            "texte": "6. Filtrage des données : Le script vérifie que toutes les colonnes sélectionnées ont des valeurs non vides avant d'écrire une entrée dans le fichier CSV, garantissant ainsi la qualité des données exportées."
+          },
+          {
+            "type": "paragraphe",
+            "texte": "7. Formatage des nombres : La proportion de comorbidité est arrondie à 3 chiffres après la virgule pour améliorer la lisibilité."
+          },
+          {
+            "type": "paragraphe",
+            "texte": "8. Export CSV : Le fichier CSV est créé avec un point-virgule comme délimiteur (format européen) et l'encodage UTF-8-sig pour assurer la compatibilité avec Excel. Une fois créé, le fichier s'ouvre automatiquement dans Excel grâce à subprocess.run()."
+          },
+          {
+            "type": "titre",
+            "texte": "Résultat"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Le fichier CSV produit contient les données nettoyées et structurées, prêtes à être analysées dans Excel ou tout autre outil de traitement de données."
+          },
+          {
+            "type": "titre",
+            "texte": "Compétences développées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet m'a permis de développer plusieurs compétences clés en Python : manipulation de fichiers JSON et CSV, gestion des encodages, tri et filtrage de données, utilisation de fonctions lambda, création de fonctions modulaires, et automatisation de tâches. J'ai également appris à gérer les erreurs et à rendre le code robuste face à différentes situations (fichier non trouvé, données manquantes, etc.)."
+          },
+          {
+            "type": "titre",
+            "texte": "Difficultés rencontrées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "La principale difficulté a été de gérer la structure imbriquée du fichier JSON et de traiter correctement la colonne niveau_prioritaire qui contenait une liste de valeurs. Il a fallu également s'assurer que toutes les données soient complètes avant l'export pour éviter les incohérences dans le fichier final."
+          }
+          ,
+          {
+            "type": "telechargement",
+            "fichier": "../SAE python/transformerJsonToCsv.py",
+            "nom": "transformerJsonToCsv.py"
+          }
+        ]
+      }
+    },
+    {
+      "id": "reporting",
+      "annee": "1 année",
+      "matieres": ["info"],
+      "titre": "Création d'un reporting",
+      "icon": "fas fa-solid fa-clipboard",
+      "image": "images/reporting-project.jpg",
+      "description": "Création d'un outil de gestion de notes avec calcul de moyenne et détermination du passage d'année",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Contexte du projet"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Dans le cadre de cette SAE, j'ai développé un outil de reporting Excel/VBA permettant la gestion dynamique des notes scolaires, basé sur l'extraction et la manipulation de données stockées dans un SGBD relationnel."
+          },
+          {
+            "type": "titre",
+            "texte": "Objectifs principaux"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Créer une application Excel avec VBA capable d'ajouter des notes dynamiquement, de calculer automatiquement la moyenne générale en prenant en compte les coefficients de chaque matière, et de déterminer si l'étudiant valide son année en fonction de la moyenne obtenue et des critères de réussite définis."
+          },
+          {
+            "type": "titre",
+            "texte": "Fonctionnalités principales"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "1. Gestion des notes : Interface permettant l'ajout, la modification et la suppression de notes pour différentes matières. Les données proviennent d'une base de données relationnelle via une connexion SGBD."
+          },
+          {
+            "type": "paragraphe",
+            "texte": "2. Calcul automatique de la moyenne : Formule VBA calculant la moyenne pondérée en multipliant chaque note par son coefficient respectif, garantissant l'exactitude du calcul même avec des structures de notation complexes."
+          },
+          {
+            "type": "paragraphe",
+            "texte": "3. Validation de passage d'année : Logique conditionnelle déterminant automatiquement si l'étudiant atteint la moyenne requise pour valider son année. Le système affiche un message de statut clair (Validé/Non validé)."
+          },
+          {
+            "type": "paragraphe",
+            "texte": "4. Visualisation des résultats : Graphiques et tableaux de synthèse montrant la comparaison entre les notes obtenues et les critères de réussite."
+          },
+          {
+            "type": "titre",
+            "texte": "Technologie utilisée"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Développement en VBA (Visual Basic for Applications) pour Excel, avec connexion à un SGBD relationnel pour l'extraction des données. Utilisation de formulaires personnalisés pour l'interface utilisateur, rendant l'application conviviale et accessible."
+          },
+          {
+            "type": "titre",
+            "texte": "Compétences développées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet m'a permis de maîtriser la programmation VBA, la création de macro Excel, la gestion des formulaires personnalisés, et la connexion à des bases de données relationnelles. J'ai également développé des compétences en conception d'interfaces utilisateur intuitives et en optimisation des calculs pour des applications métier."
+          },
+          {
+            "type": "titre",
+            "texte": "Avantages et utilité"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Cet outil automatise complètement le processus de calcul des moyennes et de détermination de la réussite, éliminant les risques d'erreurs manuelles. Il permet une prise de décision rapide et fiable concernant la validation des années scolaires, tout en fournissant une traçabilité complète des données."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/note.png",
+            "alt": "Interface de gestion des notes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "projetsql",
+      "annee": "1 année",
+      "matieres": ["info"],
+      "titre": "Projet SQL - SDIS 79",
+      "image": "images/MCD.PNG",
+      "icon": "fas fa-database",
+      "description": "Projet de base de données concernant la gestion des interventions des pompiers du SDIS 79",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Objectif :"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Notre projet visait à concevoir une base de données pour une société fictive en utilisant SQL et Oracle, incluant la création de tables, de relations et de requêtes pour l'exploitation des données."
+          },
+          {
+            "type": "titre",
+            "texte": "Méthodologie :"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Nous avons analysé les besoins, conçu les MCD et MLD avec Looping, puis implémenté et alimenté la base de données dans Oracle. Enfin, nous avons développé des requêtes SQL pour manipuler les données."
+          },
+          {
+            "type": "titre",
+            "texte": "Difficultés :"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "La principale difficulté a été la gestion des relations entre les tables, nécessitant une compréhension approfondie des cardinalités."
+          },
+          {
+            "type": "titre",
+            "texte": "Compétences acquises :"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet m'a permis d'acquérir des compétences en conception de bases de données, en SQL et en utilisation d'Oracle."
+          },
+          {
+            "type": "image",
+            "src": "../images/MCD.PNG",
+            "alt": "Modèle Conceptuel de Données"
+          },
+          {
+            "type": "titre",
+            "texte": "Schéma et DDL (tables)"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Le modèle relationnel a été implémenté en SQL (moteur InnoDB) avec des clés primaires et étrangères explicites, des index implicites via les PK, et une gestion stricte de l'intégrité référentielle. Les entités maîtres (Caserne, Employeur, Type_Engin, Type_Pompier, Habilitation, Type_Sinistre, DateY) sont reliées aux entités métiers (Pompier, Engin) et aux tables d'association (Posseder, Affecter, Lier)."
+          },
+          {
+            "type": "telechargement",
+            "fichier": "../SAE/saetable.txt",
+            "nom": "saetable.txt (Création des tables)"
+          },
+          {
+            "type": "titre",
+            "texte": "Données d'exemple (INSERT)"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Un jeu d'inserts cohérent initialise les références (casernes, employeurs, habilitations, types d'engins/pompiers, sinistres, dates) puis les entités opérationnelles (pompiers, engins) et enfin les associations (posséder, affecter, lier, mobiliser). Ces données permettent de tester rapidement les requêtes et les contraintes."
+          },
+          {
+            "type": "telechargement",
+            "fichier": "../SAE/INSERT.txt",
+            "nom": "INSERT.txt (Jeu de données)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "projetweb",
+      "annee": "2 année",
+      "matieres": ["info"],
+      "titre": "Stat2Foot",
+      "image": "images/Stat2Foot.png",
+      "icon": "fas fa-globe",
+      "description": "Réalisation d'une application web avec technologies modernes",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Objectif :"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Notre projet consistait à réaliser un site web dynamique avec des graphiques interactifs alimentés par une base de données, le thème étant libre. Nous avons choisi de créer un site dédié au football, utilisant les données de Transfermarkt pour présenter les profils des joueurs et simuler des transferts."
+          },
+          {
+            "type": "titre",
+            "texte": "Méthodologie :"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Nous avons opté pour le thème du football et avons structuré le site en plusieurs pages avec différentes approches. Certaines pages étaient dédiées à la présentation de graphiques et de tableaux, tandis que d'autres favorisaient l'interactivité avec les utilisateurs, incluant un forum de discussion, un blog, et une page affichant la météo actuelle grâce à une API. Nous avons également développé un backend en Python pour gérer le chargement des données dans les tables de la base de données. La gestion de la quantité importante de données a été un défi majeur, nécessitant une optimisation pour assurer des performances fluides."
+          },
+          {
+            "type": "titre",
+            "texte": "Difficultés :"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "La plus grande difficulté a été de gérer la quantité massive de données tout en rendant le site adapté à toutes les tailles d'écrans, assurant ainsi une expérience utilisateur optimale sur divers appareils."
+          },
+          {
+            "type": "titre",
+            "texte": "Compétences acquises :"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet m'a permis d'améliorer mes compétences en programmation web et de mieux comprendre le fonctionnement d'une base de données en arrière-plan d'un site. J'ai également acquis de l'expérience dans l'intégration et la gestion de grandes quantités de données externes, comme celles de Transfermarkt, pour enrichir le contenu du site. J'ai aussi appris à optimiser les performances pour gérer efficacement de grands volumes de données."
+          },
+          {
+            "type": "image",
+            "src": "../images/Stat2Foot.png",
+            "alt": "Capture d'écran Stat2Foot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dataviz",
+      "annee": "2 année",
+      "matieres": ["info"],
+      "image": "images/dataviz-project.jpg",
+      "titre": "Challenge Dataviz",
+      "icon": "fas fa-chart-bar",
+      "description": "Création de visualisations de données interactives et dynamiques",
+      "contenu": {
+        "sections": [
+          {
+            "type": "paragraphe",
+            "texte": "Projet de visualisation de données avec création de graphiques interactifs et tableaux de bord dynamiques."
+          },
+          {
+            "type": "titre",
+            "texte": "Contexte"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Travail réalisé en lien avec Christophe Baehr, ingénieur à Météo France. Objectif: formuler une problématique, analyser les données météorologiques et y répondre par une dataviz claire et argumentée."
+          },
+          {
+            "type": "titre",
+            "texte": "Problématique"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "La proximité des littoraux a-t-elle un impact significatif sur les conditions météorologiques ?"
+          },
+          {
+            "type": "titre",
+            "texte": "Indicateurs étudiés"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Deux indicateurs principaux ont été analysés: température moyenne et pluviométrie. Les visualisations ci-dessous illustrent leurs variations en fonction de la proximité des côtes."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/moyenne_temperature.png",
+            "alt": "Température moyenne"
+          },
+          {
+            "type": "image",
+            "src": "../SAE/pluviometrie.png",
+            "alt": "Pluviométrie"
+          },
+          {
+            "type": "titre",
+            "texte": "Méthodologie"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Définition de la problématique, sélection des indicateurs (température moyenne, pluviométrie), construction d'une segmentation \"littoral vs intérieur\" et comparaison statistique/visuelle sous Power BI."
+          },
+          {
+            "type": "titre",
+            "texte": "Segmentation littorale"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Classement des zones en \"littoral\" (communes/points à proximité immédiate des côtes) et \"intérieur\" (zones éloignées). Cette segmentation est utilisée pour comparer distributions et moyennes des indicateurs."
+          },
+          {
+            "type": "titre",
+            "texte": "Résultats"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Les zones littorales présentent des températures moyennes plus modérées (effet d'amortissement thermique maritime) et une pluviométrie souvent plus élevée ou plus régulière selon les régions exposées aux flux océaniques. Les écarts restent dépendants de la saison et de la configuration géographique locale."
+          },
+          {
+            "type": "titre",
+            "texte": "Limites et perspectives"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "La saisonnalité, la topographie et les microclimats peuvent renforcer ou atténuer l'effet littoral. Des analyses complémentaires (périodes distinctes, indices de variabilité, vents dominants) pourraient affiner la conclusion."
+          },
+          {
+            "type": "titre",
+            "texte": "Outil utilisé"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Réalisation sous Power BI (PBIX) avec nettoyage des données, création de mesures DAX, segmentation, filtres croisés et mise en forme professionnelle pour un tableau de bord interactif."
+          },
+          {
+            "type": "telechargement",
+            "fichier": "../SAE/Dataviz Yvan Yannis Hugo Zackarie Daniel.pbix",
+            "nom": "DATAVIZ.pbix (Power BI)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "dataviz-qlik",
+      "annee": "3 année",
+      "matieres": ["info"],
+      "titre": "Projet Dataviz sous Qlik",
+      "icon": "fas fa-chart-pie",
+      "description": "Création d'une problématique et de tableaux de bord interactifs sous Qlik à partir d'un jeu de données fourni par l'enseignant.",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Contexte du projet"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet a été réalisé en groupe de deux à partir d'un jeu de données fourni par l'enseignant. L'objectif était de vérifier la qualité des données, de les exploiter de manière pertinente et de concevoir une datavisualisation sous Qlik adaptée à une problématique métier claire."
+          },
+          {
+            "type": "titre",
+            "texte": "Problématique"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Nous avons choisi la problématique suivante : est-ce que le sport améliore la qualité de vie ?"
+          },
+          {
+            "type": "titre",
+            "texte": "Objectif"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "L'objectif était d'analyser les données fournies, d'identifier les informations exploitables, puis de construire trois tableaux de bord dans Qlik pour répondre à la problématique et mettre en évidence les différences entre les individus pratiquant une activité sportive et ceux qui n'en pratiquent pas."
+          },
+          {
+            "type": "titre",
+            "texte": "Tableau de bord 1 : Présentation des individus"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Le premier tableau de bord permet de présenter les individus présents dans les données reçues, afin de mieux comprendre la population étudiée et sa structure globale."
+          },
+          {
+            "type": "titre",
+            "texte": "Tableau de bord 2 : Comparatif sport / non-sport"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Le deuxième tableau de bord propose un comparatif entre les personnes qui font du sport et celles qui n'en font pas, afin d'observer d'éventuelles tendances ou différences significatives dans les indicateurs de qualité de vie."
+          },
+          {
+            "type": "titre",
+            "texte": "Tableau de bord 3 : Analyse de la qualité de vie"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Le troisième tableau de bord synthétise les résultats de l'analyse pour mettre en évidence le lien potentiel entre la pratique sportive et la qualité de vie, et aider à répondre à la problématique de départ."
+          },
+          {
+            "type": "titre",
+            "texte": "Résultats et apports"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet m'a permis de travailler la préparation et le contrôle de la qualité des données, la construction d'une problématique pertinente, la conception de tableaux de bord sous Qlik et l'analyse comparative de plusieurs populations. Il m'a également appris à structurer une présentation claire et argumentée à partir de données brutes."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/qlik_sport.png",
+            "alt": "Tableau de bord Qlik"
+          }
+        ]
+      }
+    },
+    {
+      "image": "images/rshiny-project.jpg",
+      "id": "rshiny",
+      "annee": "2 année",
+      "matieres": ["info"],
+      "titre": "R Shiny",
+      "icon": "fas fa-chart-line",
+      "description": "Développement d'applications interactives avec R Shiny",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Contexte du projet"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Dans le cadre de cette SAE, nous avons conçu une application web interactive avec RShiny basée sur Flexdashboard pour analyser et visualiser l'évolution de la pauvreté en France sur une longue période (1970-2021) à une échelle territoriale fine (départements)."
+          },
+          {
+            "type": "titre",
+            "texte": "Objectifs principaux"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "L'objectif était de centraliser des données statistiques sur la pauvreté (taux de pauvreté, indicateurs socio-économiques) et de faciliter l'analyse et le suivi de son évolution dans le temps et dans l'espace. Nous voulions également rendre ces résultats accessibles via une application web interactive ne nécessitant aucune compétence technique pour l'utilisateur final."
+          },
+          {
+            "type": "titre",
+            "texte": "Fonctionnalités de l'application"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "L'application propose des tableaux de bord interactifs permettant de sélectionner une période temporelle, de choisir un département spécifique, et de visualiser des graphiques, cartes et indicateurs clés. Une logique de navigation par pages a été mise en place, chaque page correspondant à un type de visualisation ou d'indicateur particulier."
+          },
+          {
+            "type": "titre",
+            "texte": "Technologies utilisées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Développement avec RShiny et structuration via Flexdashboard. L'application a été déployée en ligne via RPubs, permettant une consultation publique et facilitant le partage des résultats."
+          },
+          {
+            "type": "titre",
+            "texte": "Finalité et utilité"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Cet outil d'aide à l'analyse et à la décision est particulièrement utile pour des travaux universitaires, des analyses socio-économiques, et la compréhension des dynamiques territoriales de la pauvreté en France. Il permet d'observer les disparités régionales et l'évolution temporelle de cet indicateur social majeur."
+          },
+          {
+            "type": "titre",
+            "texte": "Compétences développées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet m'a permis de développer des compétences en développement web avec R, en manipulation et visualisation de données temporelles et géographiques, et en conception d'interfaces utilisateur interactives. J'ai également appris à déployer une application R Shiny en ligne et à structurer une application complexe avec Flexdashboard."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/rshiny.png",
+            "alt": "Application R Shiny"
+          },
+          {
+            "type": "telechargement",
+            "fichier": "../SAE/Présentation application Rshiny (flexdashboard).pptx",
+            "nom": "Présentation application Rshiny (flexdashboard).pptx"
+          }
+        ]
+      }
+    },
+    {
+      "id": "datawarehouse",
+      "annee": "2 année",
+      "matieres": ["info"],
+      "titre": "SAE Data Warehouse",
+      "icon": "fas fa-warehouse",
+      "description": "Intégration de données dans un Data Warehouse avec ETL et visualisation décisionnelle",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Contexte du projet"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Cette SAE d'intégration de données dans un Data Warehouse vise à mettre en place une chaîne décisionnelle complète, depuis des données brutes jusqu'à leur exploitation analytique via des tableaux de bord. Le projet est centré sur Sport One, une entreprise internationale fictive de vente d'articles de sport."
+          },
+          {
+            "type": "titre",
+            "texte": "Objectifs principaux"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Centraliser un grand volume de données hétérogènes provenant de l'entreprise (données de ventes sur six ans, informations clients, catalogue produits, données employés et géographie). Construire un entrepôt de données permettant d'analyser l'évolution des ventes selon plusieurs axes stratégiques : le temps, les produits, les clients, les employés et la localisation géographique."
+          },
+          {
+            "type": "titre",
+            "texte": "Étape 1 : Extraction, Transformation et Chargement (Talend)"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Analyse de nombreux fichiers sources aux formats variés (.csv, .excel, .txt, .mdb). Harmonisation des formats pour les rendre exploitables et transformation des données incluant nettoyage, regroupement et formatage. Le respect du Modèle Conceptuel de Données (MCD) imposé pour le Data Warehouse a été une priorité. Cette étape représenta la partie la plus chronophage du projet."
+          },
+          {
+            "type": "titre",
+            "texte": "Étape 2 : Stockage dans le Data Warehouse (Oracle)"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Création des tables du Data Warehouse dans Oracle selon les spécifications du modèle. Insertion des données préparées via Talend avec gestion des types de données et correction des erreurs. Une connexion directe entre Oracle et Power BI a été établie pour faciliter l'exploitation des données en aval."
+          },
+          {
+            "type": "titre",
+            "texte": "Étape 3 : Exploitation et Visualisation (Power BI)"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Création de tableaux de bord analytiques pour chaque axe d'analyse (ventes par produit, clients, région, etc.). Bien que nous ayons tenté une analyse approfondie des ventes et comportements clients, la qualité des données générées artificiellement a présenté des défis : absence de tendances réelles et incohérences dans les données."
+          },
+          {
+            "type": "titre",
+            "texte": "Compétences développées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet m'a permis de maîtriser concrètement le fonctionnement d'un système décisionnel complet : mise en pratique de l'ETL avec Talend, modélisation de données, stockage en entrepôt avec Oracle, et visualisation décisionnelle avec Power BI. J'ai également identifié l'importance critique de la qualité des données en data warehousing."
+          },
+          {
+            "type": "titre",
+            "texte": "Finalité du projet"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Cet projet illustre les enjeux réels du data warehousing : non seulement la chaîne technique (extraction, transformation, chargement, stockage), mais aussi la qualité et la cohérence des données sources, qui impactent directement la fiabilité des analyses décisionnelles."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/geographie2.png",
+            "alt": "Géographie Data Warehouse"
+          },
+          {
+            "type": "telechargement",
+            "fichier": "../SAE/SAE intégration de données dans un data Warehouse.pdf",
+            "nom": "SAE intégration de données dans un data Warehouse.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "al-metiers-donnees",
+      "annee": "2 année",
+      "matieres": ["info"],
+      "titre": "SAÉ - AL - Métiers de la donnée",
+      "icon": "fas fa-robot",
+      "description": "Répondre aux besoins du territoire en automatisant les fichiers Robot Framework",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Contexte"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "SAÉ demandée par le laboratoire de la Vendée : concevoir un gestionnaire pour accélérer la production et l'usage de fichiers Robot Framework, afin de répondre rapidement à des besoins territoriaux (tests et automatisations)."
+          },
+          {
+            "type": "titre",
+            "texte": "Objectif"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Fournir une application GUI clé en main pour sélectionner, exécuter, traduire et éditer des scripts .robot, avec une configuration minimale et une mise en route rapide pour les équipes métier." 
+          },
+          {
+            "type": "titre",
+            "texte": "Fonctionnalités principales"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "- Installation automatique des dépendances à partir d'un fichier de paramètres CSV (ttkbootstrap, pillow, together)." 
+          },
+          {
+            "type": "paragraphe",
+            "texte": "- Chargement du dernier fichier ouvert et gestion du thème via fichier de paramètres (persistant)."
+          },
+          {
+            "type": "paragraphe",
+            "texte": "- Sélection et exécution d'un fichier .robot (vérifie la présence de la commande robot, crée les logs)."
+          },
+          {
+            "type": "paragraphe",
+            "texte": "- Traduction/commentaire automatique d'un script .robot en français via API LLM (Together) avec affichage dans l'UI." 
+          },
+          {
+            "type": "paragraphe",
+            "texte": "- Édition guidée : ajout de snippets (clic, code libre), sauvegarde et rechargement des documentations." 
+          },
+          {
+            "type": "paragraphe",
+            "texte": "- Interface Tkinter/ttkbootstrap avec gestion du thème, icônes, GIF de chargement, et persistance (chemin du dernier fichier, thème)."
+          },
+          {
+            "type": "titre",
+            "texte": "Technologies"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Python (tkinter, ttkbootstrap), PIL pour les images/GIF, Robot Framework pour l'exécution des tests, API Together pour la génération de commentaires, CSV pour la configuration (thème, dernier fichier, dépendances)."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/saerobot.png",
+            "alt": "SAE - Présentation du gestionnaire Robot"
+          },
+          {
+            "type": "titre",
+            "texte": "Résultats et apports"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Une application packagée qui réduit l'effort de mise en route et sécurise l'usage des scripts .robot : exécution, traduction, édition et paramétrage sont centralisés dans une interface unique, adaptée aux besoins métiers du territoire vendéen." 
+          },
+          {
+            "type": "titre",
+            "texte": "Difficultés rencontrées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Gestion des dépendances sur des postes variés, configuration de la clé API et vérification de la présence de la commande robot sur l'environnement utilisateur."
+          },
+          {
+            "type": "telechargement",
+            "fichier": "../SAE/GestionnaireFichierRobot.py",
+            "nom": "GestionnaireFichierRobot.py"
+          }
+        ]
+      }
+    },
+    {
+      "id": "prevision-temporelle",
+      "annee": "1 année",
+      "matieres": ["stat"],
+      "titre": "SAÉ - Description et prévision de données temporelles",
+      "icon": "fas fa-chart-line",
+      "description": "Prévision des importations néerlandaises: saisonnalité stable, tendance quadratique, projections mensuelles jusqu’à décembre 2025 pour l’aide à la décision.",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Objectif"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Analyser et prévoir l’évolution des importations des Pays-Bas à court terme (horizon 12–16 mois) afin de fournir des éléments d’aide à la décision aux acteurs publics et privés (commerce extérieur, achats, logistique). Le projet se place dans une logique opérationnelle de suivi mensuel et communication des risques saisonniers."
+          },
+          {
+            "type": "titre",
+            "texte": "Données utilisées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Série mensuelle de 2014 à 2024 issue de l’OCDE (commerce extérieur), agrégée au niveau national. La fréquence mensuelle permet de capter les motifs saisonniers récurrents (pics et creux intra‑année) et d’évaluer la robustesse des tendances malgré les chocs exogènes (ex. Covid‑19 en 2020)."
+          },
+          {
+            "type": "titre",
+            "texte": "Méthodologie"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Décomposition de la série (tendance + saisonnalité + bruit) avec diagnostic visuel et tests (Buys‑Ballot, bandes saisonnières). Découpage apprentissage/test (2014–2023 / 2024), ajustement de la tendance, ajout d’une composante saisonnière additive, et contrôle des résidus (absence d’autocorrélation marquée)."
+          },
+          {
+            "type": "titre",
+            "texte": "Analyses réalisées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Tendance globale modérée à la hausse, perturbée par des chocs (Covid‑19 en 2020). Saisonniété marquée et stable: pics récurrents en mars et octobre, creux en février et août. Les tests confirment une saisonnalité additive (amplitude qui ne dépend pas du niveau), et la décomposition met en évidence une composante de bruit résiduel limitée."
+          },
+          {
+            "type": "titre",
+            "texte": "Indicateurs"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Croissance moyenne annuelle, amplitude saisonnière (écart pic‑creux), quantification des chocs exogènes et stabilité intra‑année des motifs. Ces indicateurs soutiennent la sélection du modèle et l’interprétation des prévisions."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/ImportationAnnuelle.png",
+            "alt": "Importations annuelles des Pays-Bas"
+          },
+          {
+            "type": "titre",
+            "texte": "Modélisation"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Comparaison des tendances linéaire, exponentielle et quadratique sous hypothèse de saisonnalité additive. Le modèle quadratique s’avère le plus performant (R² ≈ 72 %) et offre le meilleur compromis biais/variance pour la projection de court terme."
+          },
+          {
+            "type": "titre",
+            "texte": "Validation du modèle"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Évaluation sur l’échantillon de test via RMSE et MAPE, avec vérification graphique des résidus (absence de structure systématique). Les performances confirment la pertinence du modèle quadratique + saisonnalité additive pour des prévisions mensuelles."
+          },
+          {
+            "type": "titre",
+            "texte": "Prévisions"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Septembre 2024 → Décembre 2025: poursuite de la hausse des importations dans un cadre de variabilité saisonnière inchangée. Les fenêtres d’alerte opérationnelles restent positionnées autour des pics (mars, octobre) et des creux (février, août)."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/PrévisionImportation.png",
+            "alt": "Prévision des importations des Pays-Bas"
+          },
+          {
+            "type": "titre",
+            "texte": "Conclusion"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Les importations néerlandaises augmentent de façon progressive et régulière. Le modèle quadratique additif est adapté au court terme et permet de traduire des motifs saisonniers stables en prévisions actionnables."
+          },
+          {
+            "type": "titre",
+            "texte": "Limites"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Données agrégées nationales et absence de variables explicatives (prix, change, secteur). Les chocs restent difficilement anticipables. Des extensions (ARIMA saisonnier, régressions multiples, variables macro) pourraient améliorer la robustesse."
+          },
+          {
+            "type": "titre",
+            "texte": "Utilité opérationnelle"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Planification achats et logistique, calibration des politiques commerciales, communication aux décideurs avec repères saisonniers. Les pics et creux récurrents guident les arbitrages et lissage des capacités."
+          },
+          {
+            "type": "telechargement",
+            "fichier": "../SAE/Pays-Bas Rapport Yannis MOUCHARD.pdf",
+            "nom": "PaysBas Rapport Yannis MOUCHARD.pdf"
+          }
+        ]
+      }
+    }
+    ,
+    {
+      "id": "assistant-ia",
+      "annee": "3 année",
+      "matieres": ["info"],
+      "titre": "Assistant IA personnalisé",
+      "icon": "fas fa-robot",
+      "image": "../SAE/Assistant_IA.png",
+      "description": "Développement d'un assistant intelligent capable de répondre aux questions sur mon profil en exploitant toutes les données personnelles disponibles.",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Contexte du projet"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet a été initié pour explorer les capacités de l'intelligence artificielle appliquée à la personnalisation et à l'assistance. L'objectif était de créer un assistant IA capable de répondre de façon pertinente et contextuelle à toute question concernant mon parcours, mes compétences ou mes expériences, en s'appuyant sur l'ensemble des données que je lui fournis."
+          },
+          {
+            "type": "titre",
+            "texte": "Objectif"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "L'objectif principal était de concevoir un assistant intelligent qui, lorsqu'un utilisateur pose une question, analyse toutes les informations disponibles sur mon profil pour fournir une réponse personnalisée, précise et adaptée au contexte."
+          },
+          {
+            "type": "titre",
+            "texte": "Méthodologie"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "1. Collecte et structuration des données personnelles (CV, expériences, compétences, réalisations, etc.).\n2. Développement d'un moteur d'analyse basé sur l'IA pour comprendre la question posée et rechercher les informations pertinentes.\n3. Génération d'une réponse synthétique et contextualisée à partir des données collectées.\n4. Intégration d'une interface utilisateur simple pour interagir avec l'assistant."
+          },
+          {
+            "type": "titre",
+            "texte": "Fonctionnalités principales"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "- Réponse automatique et personnalisée aux questions sur mon profil\n- Analyse sémantique des questions posées\n- Recherche intelligente dans l'ensemble des données fournies\n- Synthèse et formulation de réponses adaptées\n- Interface utilisateur intuitive"
+          },
+          {
+            "type": "titre",
+            "texte": "Compétences développées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "- Traitement automatique du langage naturel (NLP)\n- Structuration et gestion de données personnelles\n- Développement d'algorithmes d'analyse sémantique\n- Génération automatique de texte\n- Conception d'interfaces utilisateur simples et efficaces"
+          },
+          {
+            "type": "image",
+            "src": "../SAE/Assistant_IA.png",
+            "alt": "Assistant IA personnalisé"
+          }
+        ]
+      }
+    },
+    {
+      "id": "economie-martinique",
+      "annee": "1 année",
+      "matieres": ["stat"],
+      "titre": "SAE Économie - Martinique",
+      "icon": "fas fa-chart-line",
+      "description": "Analyse de données économiques de la Martinique, construction d'une problématique et rédaction d'un rapport de synthèse.",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Contexte du projet"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet de première année en statistiques portait sur l'analyse de données économiques relatives à la Martinique. L'objectif était de partir d'un jeu de données librement exploitable, d'en extraire une problématique pertinente et de construire un rapport argumenté à partir des observations et indicateurs calculés."
+          },
+          {
+            "type": "titre",
+            "texte": "Objectif"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "L'objectif principal était d'étudier les données économiques de la Martinique pour identifier des tendances, mettre en évidence des écarts ou des évolutions significatives, puis formuler une problématique d'analyse claire et exploitable dans un rapport de synthèse."
+          },
+          {
+            "type": "titre",
+            "texte": "Méthodologie"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Le travail a consisté à nettoyer les données, repérer les variables pertinentes, réaliser des calculs statistiques simples, interpréter les résultats et structurer le tout dans un rapport clair. Cette démarche a permis de transformer un ensemble de données brutes en une analyse compréhensible et argumentée."
+          },
+          {
+            "type": "titre",
+            "texte": "Résultat"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Le projet a abouti à un rapport complet présentant la problématique choisie, les principaux constats issus de l'analyse des données et une conclusion mettant en avant les enseignements tirés de l'étude économique de la Martinique."
+          },
+          {
+            "type": "titre",
+            "texte": "Compétences développées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet m'a permis de développer des compétences en analyse statistique, interprétation de données, formulation de problématique, rédaction de rapport et présentation d'arguments à partir d'observations chiffrées."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/martinique_analyse.png",
+            "alt": "Analyse des données économiques de la Martinique"
+          },
+          {
+            "type": "telechargement",
+            "fichier": "../SAE/SAE Economie MOUCHARD Yannis.pdf",
+            "nom": "SAE Economie MOUCHARD Yannis.pdf"
+          }
+        ]
+      }
+    },
+    {
+      "id": "migration-nosql",
+      "annee": "2 année",
+      "matieres": ["info"],
+      "titre": "SAÉ - Migration de données vers MongoDB",
+      "icon": "fas fa-database",
+      "description": "Migration d'une base SQLite vers MongoDB, avec requêtes SQL, script Python et tableau de bord géographique.",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Contexte du projet"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet porte sur la migration d'une base relationnelle SQLite vers un environnement NoSQL MongoDB pour le suivi des transports urbains à Paris en 2055. Les données concernent les lignes, arrêts, véhicules, chauffeurs, incidents, capteurs environnementaux et quartiers."
+          },
+          {
+            "type": "titre",
+            "texte": "Objectifs"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "L'objectif est de préparer la migration, de transformer le modèle relationnel en collections MongoDB, puis de vérifier le résultat à l'aide de requêtes tests et d'un tableau de bord interactif avec cartographie."
+          },
+          {
+            "type": "titre",
+            "texte": "Travaux réalisés"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "1. Écriture de requêtes SQL de contrôle sur la base SQLite.\n2. Réflexion sur la structure JSON à adopter dans MongoDB.\n3. Script Python de migration des données vers MongoDB.\n4. Réécriture des requêtes de test en MongoDB avec Python.\n5. Préparation d'un tableau de bord avec graphiques et carte choroplèthe."
+          },
+          {
+            "type": "titre",
+            "texte": "Compétences développées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet m'a permis de travailler la modélisation de données, les requêtes SQL, la manipulation de données avec Python, la migration vers MongoDB et la visualisation de données géographiques et temporelles."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/migration_no_sql.png",
+            "alt": "Migration vers MongoDB"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mydental-bi",
+      "annee": "3 année",
+      "matieres": ["info"],
+      "titre": "MYDental BI - Tableau de bord dentaire",
+      "icon": "fas fa-tooth",
+      "description": "Application BI pour un centre dentaire avec tableaux de bord, extraction de données, indicateurs de performance et visualisations interactives.",
+      "contenu": {
+        "sections": [
+          {
+            "type": "titre",
+            "texte": "Résumé du projet"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "MYDental BI est une application de business intelligence dédiée à un centre dentaire. Le projet vise à centraliser l'extraction des données métier, à suivre les indicateurs de performance et à proposer des visualisations claires pour analyser les visites patients, l'activité du cabinet et les résultats financiers."
+          },
+          {
+            "type": "titre",
+            "texte": "But"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "L'objectif principal est de fournir un outil de pilotage pour le centre dentaire MYDental afin de suivre les rendez-vous, les visites patients, les performances du cabinet et les données d'aide à la décision à travers des tableaux de bord front et back."
+          },
+          {
+            "type": "titre",
+            "texte": "Stack principale"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Backend : Node.js et Express avec un point d'entrée server.js. Base de données : MariaDB avec les scripts SQL d'import. Frontend : fichiers statiques HTML, JavaScript et D3.js. Conteneurisation : Docker et Docker Compose pour lancer l'application et la base de données."
+          },
+          {
+            "type": "titre",
+            "texte": "Structure du dépôt"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Le dépôt contient package.json pour les dépendances et le script npm start, docker-compose.yml pour orchestrer les services, Dockerfile pour l'image applicative, db/sql/import.sql pour l'import des données, public/ pour les vues et visualisations, ainsi que routes/ pour les endpoints Express."
+          },
+          {
+            "type": "titre",
+            "texte": "Pages et vues clés"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Les principales pages incluent index.html, doctorPerformance.html, appointments.html, finance.html et patient.html. Elles servent à afficher les dashboards, les tableaux de suivi et les analyses métier du centre dentaire."
+          },
+          {
+            "type": "titre",
+            "texte": "Compétences développées"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Ce projet m'a permis de travailler le développement web full stack, l'exploitation de données relationnelles, la création de tableaux de bord décisionnels, l'industrialisation avec Docker et la structuration d'une application orientée visualisation de données métier."
+          },
+          {
+            "type": "titre",
+            "texte": "Lancement"
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Le projet est prévu pour être lancé avec npm start en local, ou via Docker Compose. L'application est accessible par défaut sur http://localhost:3000/."
+          },
+          {
+            "type": "image",
+            "src": "../SAE/my_dental_bi.png",
+            "alt": "Capture MYDental"
+          }
+        ]
+      }
+    },
+    {
+        "id": "accidents-vie",
+        "annee": "1 année",
+        "matieres": ["stat"],
+        "titre": "SAE Économie - Les accidents de la vie",
+        "icon": "fas fa-chart-pie",
+        "image": "../SAE/ma_viepng.png",
+        "description": "Analyse statistique des accidents de la vie en Martinique, construction d'une problématique et rédaction d'un rapport d'étude.",
+        "contenu": {
+          "sections": [
+            {
+              "type": "titre",
+              "texte": "Contexte du projet"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "Ce projet de première année en statistiques portait sur l'étude des accidents de la vie à partir de données concernant la Martinique. L'objectif était de partir d'un corpus de données librement exploitable, d'identifier une problématique pertinente et d'en tirer un rapport clair et argumenté."
+            },
+            {
+              "type": "titre",
+              "texte": "Objectif"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "L'objectif principal était d'analyser les données disponibles afin de dégager des tendances, comparer des indicateurs et construire une problématique statistique adaptée à l'étude de la Martinique."
+            },
+            {
+              "type": "titre",
+              "texte": "Méthodologie"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "Le travail a consisté à explorer les données, sélectionner les variables utiles, réaliser des calculs statistiques simples et structurer les résultats dans un rapport. Cette démarche a permis de transformer les données brutes en une analyse compréhensible et exploitable."
+            },
+            {
+              "type": "titre",
+              "texte": "Résultat"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "Le projet a abouti à un rapport présentant la problématique choisie, les principaux constats de l'analyse et une conclusion synthétique sur les accidents de la vie en Martinique."
+            },
+            {
+              "type": "titre",
+              "texte": "Compétences développées"
+            },
+            {
+              "type": "paragraphe",
+              "texte": "Ce projet m'a permis de développer des compétences en analyse statistique, interprétation de données, formulation de problématique et rédaction de rapport."
+            },
+            {
+            "type": "image",
+            "src": "../SAE/ma_viepng.png",
+            "alt": "Capture MYDental"
+            },
+            {
+              "type": "telechargement",
+              "fichier": "../SAE/Les accidents de la vie.pptx",
+              "nom": "Les accidents de la vie.pptx"
+            }
+          ]
+        }
+    }
+  ]
+}
